@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Conversor de Moeda</string>
+    <string name="titulo_carteira">Carteira do Usuário</string>
+    <string name="saldo_reais">Reais</string>
+    <string name="saldo_dolares">Dólares</string>
+    <string name="saldo_bitcoin">Bitcoin</string>
+    <string name="converter_recursos">Converter Recursos</string>
+    <string name="titulo_conversao">Converter Recursos</string>
+    <string name="moeda_origem">Moeda de origem</string>
+    <string name="moeda_destino">Moeda de destino</string>
+    <string name="valor_converter">Valor a converter</string>
+    <string name="hint_valor">Ex: 100,00</string>
+    <string name="botao_converter">Converter</string>
+    <string name="botao_voltar">Voltar</string>
+    <string name="resultado_inicial">Informe os dados para realizar a conversão.</string>
+</resources>
